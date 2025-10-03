@@ -1,0 +1,27 @@
+# Ignore all text dataset files
+
+*.txt
+*.csv
+
+# Python cache files
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+
+.venv/
+env/
+venv/
+
+# IDE files
+
+.vscode/
+.idea/
+
+# OS-specific files
+
+.DS_Store
+Thumbs.db

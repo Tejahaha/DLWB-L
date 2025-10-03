@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>XOR Nerual Network</title>
+</head>
+<body>
+<h2>AND Prediction Using Neural Network</h2>
+<form method = "POST">
+    <label>X1:</label>
+    <input type="number" name="x1" min="0" max="1" required><br><br>
+    <label>X2:</label>
+    <input type="number" name="x2" min="0" max="1" required><br><br>
+    <input type="submit" value="Predict">
+
+</form>
+{% if result is not none %}
+<h3>Prediction:{{ result }}</h3>
+{% endif %}
+</body>
+</html>
